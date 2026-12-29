@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-28",
-  "source_timestamp": "December 28, 2026 5:00 AM",
+  "as_of": "2026-12-29",
+  "source_timestamp": "December 29, 2026 5:00 AM",
   "games": [
     {
       "game_no": 630,
       "name": "$500,000 ROYAL CASH",
       "price": 20.0,
       "percent_unsold": 0.0,
-      "total_unclaimed": 725060.0,
+      "total_unclaimed": 724930.0,
       "top_prizes": [
         {
           "level": 500000,
@@ -50,7 +50,7 @@
       "name": "TIC TAC MULTIPLIER",
       "price": 2.0,
       "percent_unsold": 0.4,
-      "total_unclaimed": 112208.0,
+      "total_unclaimed": 112146.0,
       "top_prizes": [
         {
           "level": 10000,
@@ -63,10 +63,10 @@
       ],
       "print_run": 840000,
       "remaining_tickets": 3360,
-      "ev_per_ticket": 33.395238,
-      "ev_ratio": 16.697619,
+      "ev_per_ticket": 33.376786,
+      "ev_ratio": 16.688393,
       "ev_ratio_adjusted": null,
-      "relative_score": 280520.0,
+      "relative_score": 280365.0,
       "top_prize_odds_now": 3360.0,
       "dead_game": false,
       "flags": [
@@ -75,26 +75,26 @@
         "low_inventory"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
       "remaining_tickets_min": 2940,
       "remaining_tickets_max": 3780,
-      "ev_ratio_min": 14.842328,
-      "ev_ratio_max": 19.082993,
+      "ev_ratio_min": 14.834127,
+      "ev_ratio_max": 19.072449,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 8.34881
+          "ev_ratio": 8.344197
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 3.339524
+          "ev_ratio": 3.337679
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.834881
+          "ev_ratio": 0.83442
         }
       ],
       "overall_odds_launch": 4.27
@@ -104,7 +104,7 @@
       "name": "MAINE CROSSWORD",
       "price": 3.0,
       "percent_unsold": 3.6,
-      "total_unclaimed": 812098.0,
+      "total_unclaimed": 811611.0,
       "top_prizes": [
         {
           "level": 30000,
@@ -117,10 +117,10 @@
       ],
       "print_run": 5400000,
       "remaining_tickets": 194400,
-      "ev_per_ticket": 4.177459,
-      "ev_ratio": 1.392486,
+      "ev_per_ticket": 4.174954,
+      "ev_ratio": 1.391651,
       "ev_ratio_adjusted": null,
-      "relative_score": 225582.777778,
+      "relative_score": 225447.5,
       "top_prize_odds_now": 194400.0,
       "dead_game": false,
       "flags": [
@@ -134,20 +134,20 @@
       "reason": "Very little inventory data behind this estimate \u2014 treat this score with caution.",
       "remaining_tickets_min": 191700,
       "remaining_tickets_max": 197100,
-      "ev_ratio_min": 1.373411,
-      "ev_ratio_max": 1.412099,
+      "ev_ratio_min": 1.372588,
+      "ev_ratio_max": 1.411252,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.696243
+          "ev_ratio": 0.695826
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.278497
+          "ev_ratio": 0.27833
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.069624
+          "ev_ratio": 0.069583
         }
       ],
       "overall_odds_launch": 3.32
@@ -157,7 +157,7 @@
       "name": "MONEY TO GO!",
       "price": 5.0,
       "percent_unsold": 5.2,
-      "total_unclaimed": 256275.0,
+      "total_unclaimed": 256240.0,
       "top_prizes": [
         {
           "level": 10000,
@@ -170,10 +170,10 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 49920,
-      "ev_per_ticket": 5.133714,
-      "ev_ratio": 1.026743,
+      "ev_per_ticket": 5.133013,
+      "ev_ratio": 1.026603,
       "ev_ratio_adjusted": null,
-      "relative_score": 49283.653846,
+      "relative_score": 49276.923077,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -186,20 +186,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 49440,
       "remaining_tickets_max": 50400,
-      "ev_ratio_min": 1.016964,
-      "ev_ratio_max": 1.036711,
+      "ev_ratio_min": 1.016825,
+      "ev_ratio_max": 1.03657,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.513372
+          "ev_ratio": 0.513302
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.205349
+          "ev_ratio": 0.205321
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.051337
+          "ev_ratio": 0.05133
         }
       ],
       "overall_odds_launch": 3.88
@@ -209,7 +209,7 @@
       "name": "MAINE MILLIONS",
       "price": 30.0,
       "percent_unsold": 8.8,
-      "total_unclaimed": 6082690.0,
+      "total_unclaimed": 6082430.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -234,10 +234,10 @@
       ],
       "print_run": 2600000,
       "remaining_tickets": 228800,
-      "ev_per_ticket": 26.585184,
-      "ev_ratio": 0.886173,
+      "ev_per_ticket": 26.584047,
+      "ev_ratio": 0.886135,
       "ev_ratio_adjusted": null,
-      "relative_score": 691214.772727,
+      "relative_score": 691185.227273,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -250,20 +250,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 227500,
       "remaining_tickets_max": 230100,
-      "ev_ratio_min": 0.881166,
-      "ev_ratio_max": 0.891237,
+      "ev_ratio_min": 0.881128,
+      "ev_ratio_max": 0.891199,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.443087
+          "ev_ratio": 0.443068
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.177235
+          "ev_ratio": 0.177227
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.044309
+          "ev_ratio": 0.044307
         }
       ],
       "overall_odds_launch": 2.65
@@ -272,8 +272,8 @@
       "game_no": 656,
       "name": "POWER SPOT",
       "price": 5.0,
-      "percent_unsold": 10.2,
-      "total_unclaimed": 760445.0,
+      "percent_unsold": 9.8,
+      "total_unclaimed": 755335.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -289,37 +289,37 @@
         }
       ],
       "print_run": 1320000,
-      "remaining_tickets": 134640,
-      "ev_per_ticket": 5.647987,
-      "ev_ratio": 1.129597,
+      "remaining_tickets": 129360,
+      "ev_per_ticket": 5.839015,
+      "ev_ratio": 1.167803,
       "ev_ratio_adjusted": null,
-      "relative_score": 74553.431373,
-      "top_prize_odds_now": 134640.0,
+      "relative_score": 77075.0,
+      "top_prize_odds_now": 129360.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate"
       ],
       "confidence": "medium",
-      "value_score": 65,
-      "grade": "B-",
+      "value_score": 82,
+      "grade": "A-",
       "rated": true,
       "reason": "Inventory is thinning; the expected-value estimate carries moderate uncertainty.",
-      "remaining_tickets_min": 133980,
-      "remaining_tickets_max": 135300,
-      "ev_ratio_min": 1.124087,
-      "ev_ratio_max": 1.135162,
+      "remaining_tickets_min": 128700,
+      "remaining_tickets_max": 130020,
+      "ev_ratio_min": 1.161875,
+      "ev_ratio_max": 1.173792,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.564799
+          "ev_ratio": 0.583902
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.225919
+          "ev_ratio": 0.233561
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.05648
+          "ev_ratio": 0.05839
         }
       ],
       "overall_odds_launch": 3.82
@@ -329,7 +329,7 @@
       "name": "ULTIMATE BONUS PAYOUT",
       "price": 10.0,
       "percent_unsold": 5.0,
-      "total_unclaimed": 555680.0,
+      "total_unclaimed": 555640.0,
       "top_prizes": [
         {
           "level": 5000,
@@ -346,10 +346,10 @@
       ],
       "print_run": 1200000,
       "remaining_tickets": 60000,
-      "ev_per_ticket": 9.261333,
-      "ev_ratio": 0.926133,
+      "ev_per_ticket": 9.260667,
+      "ev_ratio": 0.926067,
       "ev_ratio_adjusted": null,
-      "relative_score": 111136.0,
+      "relative_score": 111128.0,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -362,20 +362,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 59400,
       "remaining_tickets_max": 60600,
-      "ev_ratio_min": 0.916964,
-      "ev_ratio_max": 0.935488,
+      "ev_ratio_min": 0.916898,
+      "ev_ratio_max": 0.935421,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.463067
+          "ev_ratio": 0.463034
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.185227
+          "ev_ratio": 0.185213
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.046307
+          "ev_ratio": 0.046303
         }
       ],
       "overall_odds_launch": 3.47
@@ -385,7 +385,7 @@
       "name": "$50,000 BANKROLL",
       "price": 20.0,
       "percent_unsold": 0.3,
-      "total_unclaimed": 227410.0,
+      "total_unclaimed": 227340.0,
       "top_prizes": [
         {
           "level": 5000,
@@ -402,10 +402,10 @@
       ],
       "print_run": 720000,
       "remaining_tickets": 2160,
-      "ev_per_ticket": 105.282407,
-      "ev_ratio": 5.26412,
+      "ev_per_ticket": 105.25,
+      "ev_ratio": 5.2625,
       "ev_ratio_adjusted": null,
-      "relative_score": 758033.333333,
+      "relative_score": 757800.0,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -420,20 +420,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 1800,
       "remaining_tickets_max": 2520,
-      "ev_ratio_min": 4.512103,
-      "ev_ratio_max": 6.316944,
+      "ev_ratio_min": 4.510714,
+      "ev_ratio_max": 6.315,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 2.63206
+          "ev_ratio": 2.63125
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 1.052824
+          "ev_ratio": 1.0525
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.263206
+          "ev_ratio": 0.263125
         }
       ],
       "overall_odds_launch": 2.81
@@ -443,7 +443,7 @@
       "name": "COUNT `EM UP",
       "price": 2.0,
       "percent_unsold": 10.0,
-      "total_unclaimed": 215847.0,
+      "total_unclaimed": 215429.0,
       "top_prizes": [
         {
           "level": 15000,
@@ -456,36 +456,36 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 96000,
-      "ev_per_ticket": 2.248406,
-      "ev_ratio": 1.124203,
+      "ev_per_ticket": 2.244052,
+      "ev_ratio": 1.122026,
       "ev_ratio_adjusted": null,
-      "relative_score": 21584.7,
+      "relative_score": 21542.9,
       "top_prize_odds_now": 96000.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate"
       ],
       "confidence": "medium",
-      "value_score": 64,
-      "grade": "B-",
+      "value_score": 77,
+      "grade": "B+",
       "rated": true,
       "reason": "Inventory is thinning; the expected-value estimate carries moderate uncertainty.",
       "remaining_tickets_min": 95520,
       "remaining_tickets_max": 96480,
-      "ev_ratio_min": 1.11861,
-      "ev_ratio_max": 1.129852,
+      "ev_ratio_min": 1.116444,
+      "ev_ratio_max": 1.127664,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.562102
+          "ev_ratio": 0.561013
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.224841
+          "ev_ratio": 0.224405
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.05621
+          "ev_ratio": 0.056101
         }
       ],
       "overall_odds_launch": 4.19
@@ -495,7 +495,7 @@
       "name": "9`S IN A LINE",
       "price": 5.0,
       "percent_unsold": 0.9,
-      "total_unclaimed": 119910.0,
+      "total_unclaimed": 119830.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -504,10 +504,10 @@
       ],
       "print_run": 1200000,
       "remaining_tickets": 10800,
-      "ev_per_ticket": 11.102778,
-      "ev_ratio": 2.220556,
+      "ev_per_ticket": 11.09537,
+      "ev_ratio": 2.219074,
       "ev_ratio_adjusted": null,
-      "relative_score": 133233.333333,
+      "relative_score": 133144.444444,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -522,20 +522,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 10200,
       "remaining_tickets_max": 11400,
-      "ev_ratio_min": 2.103684,
-      "ev_ratio_max": 2.351176,
+      "ev_ratio_min": 2.102281,
+      "ev_ratio_max": 2.349608,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 1.110278
+          "ev_ratio": 1.109537
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.444111
+          "ev_ratio": 0.443815
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.111028
+          "ev_ratio": 0.110954
         }
       ],
       "overall_odds_launch": 3.82
@@ -545,7 +545,7 @@
       "name": "$100,000 WINNING 7",
       "price": 5.0,
       "percent_unsold": 4.7,
-      "total_unclaimed": 270950.0,
+      "total_unclaimed": 270920.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -557,7 +557,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 57648.93617,
+      "relative_score": 57642.553191,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -581,7 +581,7 @@
       "name": "CASH BONANZA",
       "price": 20.0,
       "percent_unsold": 14.6,
-      "total_unclaimed": 2128420.0,
+      "total_unclaimed": 2128340.0,
       "top_prizes": [
         {
           "level": 50000,
@@ -610,10 +610,10 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 140160,
-      "ev_per_ticket": 15.185645,
-      "ev_ratio": 0.759282,
+      "ev_per_ticket": 15.185074,
+      "ev_ratio": 0.759254,
       "ev_ratio_adjusted": null,
-      "relative_score": 145782.191781,
+      "relative_score": 145776.712329,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [],
@@ -624,20 +624,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 139680,
       "remaining_tickets_max": 140640,
-      "ev_ratio_min": 0.756691,
-      "ev_ratio_max": 0.761891,
+      "ev_ratio_min": 0.756662,
+      "ev_ratio_max": 0.761863,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.379641
+          "ev_ratio": 0.379627
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.151856
+          "ev_ratio": 0.151851
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.037964
+          "ev_ratio": 0.037963
         }
       ],
       "overall_odds_launch": 2.89
@@ -682,7 +682,7 @@
       "name": "PINBALL PAYOUT",
       "price": 2.0,
       "percent_unsold": 7.5,
-      "total_unclaimed": 158175.0,
+      "total_unclaimed": 158129.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -691,10 +691,10 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 72000,
-      "ev_per_ticket": 2.196875,
-      "ev_ratio": 1.098437,
+      "ev_per_ticket": 2.196236,
+      "ev_ratio": 1.098118,
       "ev_ratio_adjusted": null,
-      "relative_score": 21090.0,
+      "relative_score": 21083.866667,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -707,20 +707,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 71520,
       "remaining_tickets_max": 72480,
-      "ev_ratio_min": 1.091163,
-      "ev_ratio_max": 1.10581,
+      "ev_ratio_min": 1.090846,
+      "ev_ratio_max": 1.105488,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.549219
+          "ev_ratio": 0.549059
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.219687
+          "ev_ratio": 0.219624
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.054922
+          "ev_ratio": 0.054906
         }
       ],
       "overall_odds_launch": 4.16
@@ -730,7 +730,7 @@
       "name": "CASH TIMES 10",
       "price": 10.0,
       "percent_unsold": 0.1,
-      "total_unclaimed": 573475.0,
+      "total_unclaimed": 565415.0,
       "top_prizes": [
         {
           "level": 250000,
@@ -750,15 +750,15 @@
         },
         {
           "level": 500,
-          "remaining": 20
+          "remaining": 19
         }
       ],
       "print_run": 1200000,
       "remaining_tickets": 1200,
-      "ev_per_ticket": 477.895833,
-      "ev_ratio": 47.789583,
+      "ev_per_ticket": 471.179167,
+      "ev_ratio": 47.117917,
       "ev_ratio_adjusted": null,
-      "relative_score": 5734750.0,
+      "relative_score": 5654150.0,
       "top_prize_odds_now": 1200.0,
       "dead_game": false,
       "flags": [
@@ -767,26 +767,26 @@
         "low_inventory"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
       "remaining_tickets_min": 600,
       "remaining_tickets_max": 1800,
-      "ev_ratio_min": 31.859722,
-      "ev_ratio_max": 95.579167,
+      "ev_ratio_min": 31.411944,
+      "ev_ratio_max": 94.235833,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 23.894792
+          "ev_ratio": 23.558959
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 9.557917
+          "ev_ratio": 9.423583
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 2.389479
+          "ev_ratio": 2.355896
         }
       ],
       "overall_odds_launch": 3.39
@@ -796,7 +796,7 @@
       "name": "CROSSWORD BONUS",
       "price": 5.0,
       "percent_unsold": 5.6,
-      "total_unclaimed": 453490.0,
+      "total_unclaimed": 453460.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -809,10 +809,10 @@
       ],
       "print_run": 1560000,
       "remaining_tickets": 87360,
-      "ev_per_ticket": 5.191049,
-      "ev_ratio": 1.03821,
+      "ev_per_ticket": 5.190705,
+      "ev_ratio": 1.038141,
       "ev_ratio_adjusted": null,
-      "relative_score": 80980.357143,
+      "relative_score": 80975.0,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -825,20 +825,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 86580,
       "remaining_tickets_max": 88140,
-      "ev_ratio_min": 1.029022,
-      "ev_ratio_max": 1.047563,
+      "ev_ratio_min": 1.028954,
+      "ev_ratio_max": 1.047494,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.519105
+          "ev_ratio": 0.519071
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.207642
+          "ev_ratio": 0.207628
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.051911
+          "ev_ratio": 0.051907
         }
       ],
       "overall_odds_launch": 3.52
@@ -848,7 +848,7 @@
       "name": "BLAZING BUCKS",
       "price": 10.0,
       "percent_unsold": 16.8,
-      "total_unclaimed": 1672090.0,
+      "total_unclaimed": 1671705.0,
       "top_prizes": [
         {
           "level": 10000,
@@ -869,10 +869,10 @@
       ],
       "print_run": 1320000,
       "remaining_tickets": 221760,
-      "ev_per_ticket": 7.540088,
-      "ev_ratio": 0.754009,
+      "ev_per_ticket": 7.538352,
+      "ev_ratio": 0.753835,
       "ev_ratio_adjusted": null,
-      "relative_score": 99529.166667,
+      "relative_score": 99506.25,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [],
@@ -883,20 +883,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 221100,
       "remaining_tickets_max": 222420,
-      "ev_ratio_min": 0.751771,
-      "ev_ratio_max": 0.75626,
+      "ev_ratio_min": 0.751598,
+      "ev_ratio_max": 0.756085,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.377005
+          "ev_ratio": 0.376918
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.150802
+          "ev_ratio": 0.150767
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.0377
+          "ev_ratio": 0.037692
         }
       ],
       "overall_odds_launch": 3.41
@@ -906,7 +906,7 @@
       "name": "ACE IN THE HOLE",
       "price": 2.0,
       "percent_unsold": 10.0,
-      "total_unclaimed": 212542.0,
+      "total_unclaimed": 212516.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -915,10 +915,10 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 96000,
-      "ev_per_ticket": 2.213979,
-      "ev_ratio": 1.10699,
+      "ev_per_ticket": 2.213708,
+      "ev_ratio": 1.106854,
       "ev_ratio_adjusted": null,
-      "relative_score": 21254.2,
+      "relative_score": 21251.6,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -931,20 +931,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 95520,
       "remaining_tickets_max": 96480,
-      "ev_ratio_min": 1.101482,
-      "ev_ratio_max": 1.112552,
+      "ev_ratio_min": 1.101347,
+      "ev_ratio_max": 1.112416,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.553495
+          "ev_ratio": 0.553427
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.221398
+          "ev_ratio": 0.221371
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.05535
+          "ev_ratio": 0.055343
         }
       ],
       "overall_odds_launch": 4.18
@@ -953,8 +953,8 @@
       "game_no": 682,
       "name": "BIG MONEY SPECTACULAR",
       "price": 2.0,
-      "percent_unsold": 31.9,
-      "total_unclaimed": 546627.0,
+      "percent_unsold": 30.5,
+      "total_unclaimed": 542163.0,
       "top_prizes": [
         {
           "level": 10000,
@@ -966,37 +966,37 @@
         }
       ],
       "print_run": 840000,
-      "remaining_tickets": 267960,
-      "ev_per_ticket": 2.039957,
-      "ev_ratio": 1.019979,
+      "remaining_tickets": 256200,
+      "ev_per_ticket": 2.116171,
+      "ev_ratio": 1.058085,
       "ev_ratio_adjusted": null,
-      "relative_score": 17135.642633,
-      "top_prize_odds_now": 89320.0,
+      "relative_score": 17775.836066,
+      "top_prize_odds_now": 85400.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate"
       ],
       "confidence": "high",
-      "value_score": 69,
-      "grade": "B",
+      "value_score": 89,
+      "grade": "A",
       "rated": true,
       "reason": "Based on solid inventory data; the expected-value estimate is comparatively reliable.",
-      "remaining_tickets_min": 267540,
-      "remaining_tickets_max": 268380,
-      "ev_ratio_min": 1.018383,
-      "ev_ratio_max": 1.02158,
+      "remaining_tickets_min": 255780,
+      "remaining_tickets_max": 256620,
+      "ev_ratio_min": 1.056354,
+      "ev_ratio_max": 1.059823,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.50999
+          "ev_ratio": 0.529043
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.203996
+          "ev_ratio": 0.211617
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.050999
+          "ev_ratio": 0.052904
         }
       ],
       "overall_odds_launch": 4.16
@@ -1006,7 +1006,7 @@
       "name": "LADY LUCK",
       "price": 5.0,
       "percent_unsold": 1.6,
-      "total_unclaimed": 186740.0,
+      "total_unclaimed": 186645.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -1015,10 +1015,10 @@
       ],
       "print_run": 1200000,
       "remaining_tickets": 19200,
-      "ev_per_ticket": 9.726042,
-      "ev_ratio": 1.945208,
+      "ev_per_ticket": 9.721094,
+      "ev_ratio": 1.944219,
       "ev_ratio_adjusted": null,
-      "relative_score": 116712.5,
+      "relative_score": 116653.125,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -1033,20 +1033,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 18600,
       "remaining_tickets_max": 19800,
-      "ev_ratio_min": 1.886263,
-      "ev_ratio_max": 2.007957,
+      "ev_ratio_min": 1.885303,
+      "ev_ratio_max": 2.006935,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.972604
+          "ev_ratio": 0.97211
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.389042
+          "ev_ratio": 0.388844
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.09726
+          "ev_ratio": 0.097211
         }
       ],
       "overall_odds_launch": 3.78
@@ -1056,7 +1056,7 @@
       "name": "WINNING STREAK",
       "price": 5.0,
       "percent_unsold": 14.0,
-      "total_unclaimed": 614135.0,
+      "total_unclaimed": 614020.0,
       "top_prizes": [
         {
           "level": 2500,
@@ -1073,10 +1073,10 @@
       ],
       "print_run": 1200000,
       "remaining_tickets": 168000,
-      "ev_per_ticket": 3.655565,
-      "ev_ratio": 0.731113,
+      "ev_per_ticket": 3.654881,
+      "ev_ratio": 0.730976,
       "ev_ratio_adjusted": null,
-      "relative_score": 43866.785714,
+      "relative_score": 43858.571429,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [],
@@ -1087,20 +1087,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 167400,
       "remaining_tickets_max": 168600,
-      "ev_ratio_min": 0.728511,
-      "ev_ratio_max": 0.733734,
+      "ev_ratio_min": 0.728375,
+      "ev_ratio_max": 0.733596,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.365557
+          "ev_ratio": 0.365488
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.146223
+          "ev_ratio": 0.146195
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.036556
+          "ev_ratio": 0.036549
         }
       ],
       "overall_odds_launch": 3.76
@@ -1110,7 +1110,7 @@
       "name": "20X THE WIN",
       "price": 5.0,
       "percent_unsold": 2.1,
-      "total_unclaimed": 251485.0,
+      "total_unclaimed": 251175.0,
       "top_prizes": [
         {
           "level": 5000,
@@ -1123,10 +1123,10 @@
       ],
       "print_run": 1560000,
       "remaining_tickets": 32760,
-      "ev_per_ticket": 7.676587,
-      "ev_ratio": 1.535317,
+      "ev_per_ticket": 7.667125,
+      "ev_ratio": 1.533425,
       "ev_ratio_adjusted": null,
-      "relative_score": 119754.761905,
+      "relative_score": 119607.142857,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -1141,20 +1141,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 31980,
       "remaining_tickets_max": 33540,
-      "ev_ratio_min": 1.499612,
-      "ev_ratio_max": 1.572764,
+      "ev_ratio_min": 1.497764,
+      "ev_ratio_max": 1.570826,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.767659
+          "ev_ratio": 0.766713
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.307063
+          "ev_ratio": 0.306685
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.076766
+          "ev_ratio": 0.076671
         }
       ],
       "overall_odds_launch": 3.87
@@ -1164,7 +1164,7 @@
       "name": "25X THE WIN",
       "price": 10.0,
       "percent_unsold": 30.6,
-      "total_unclaimed": 3350140.0,
+      "total_unclaimed": 3345215.0,
       "top_prizes": [
         {
           "level": 10000,
@@ -1180,15 +1180,15 @@
         },
         {
           "level": 500,
-          "remaining": 135
+          "remaining": 134
         }
       ],
       "print_run": 1440000,
       "remaining_tickets": 440640,
-      "ev_per_ticket": 7.602896,
-      "ev_ratio": 0.76029,
+      "ev_per_ticket": 7.591719,
+      "ev_ratio": 0.759172,
       "ev_ratio_adjusted": null,
-      "relative_score": 109481.699346,
+      "relative_score": 109320.751634,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [],
@@ -1199,20 +1199,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 439920,
       "remaining_tickets_max": 441360,
-      "ev_ratio_min": 0.759049,
-      "ev_ratio_max": 0.761534,
+      "ev_ratio_min": 0.757933,
+      "ev_ratio_max": 0.760414,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.380145
+          "ev_ratio": 0.379586
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.152058
+          "ev_ratio": 0.151834
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.038015
+          "ev_ratio": 0.037959
         }
       ],
       "overall_odds_launch": 3.36
@@ -1221,8 +1221,8 @@
       "game_no": 687,
       "name": "10X THE WIN",
       "price": 2.0,
-      "percent_unsold": 6.8,
-      "total_unclaimed": 355889.0,
+      "percent_unsold": 6.0,
+      "total_unclaimed": 352141.0,
       "top_prizes": [
         {
           "level": 20000,
@@ -1234,38 +1234,38 @@
         }
       ],
       "print_run": 1560000,
-      "remaining_tickets": 106080,
-      "ev_per_ticket": 3.354911,
-      "ev_ratio": 1.677456,
+      "remaining_tickets": 93600,
+      "ev_per_ticket": 3.76219,
+      "ev_ratio": 1.881095,
       "ev_ratio_adjusted": null,
-      "relative_score": 52336.617647,
-      "top_prize_odds_now": 106080.0,
+      "relative_score": 58690.166667,
+      "top_prize_odds_now": 93600.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate",
         "ev_out_of_range"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
-      "remaining_tickets_min": 105300,
-      "remaining_tickets_max": 106860,
-      "ev_ratio_min": 1.665211,
-      "ev_ratio_max": 1.689881,
+      "remaining_tickets_min": 92820,
+      "remaining_tickets_max": 94380,
+      "ev_ratio_min": 1.865549,
+      "ev_ratio_max": 1.896903,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.838728
+          "ev_ratio": 0.940548
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.335491
+          "ev_ratio": 0.376219
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.083873
+          "ev_ratio": 0.094055
         }
       ],
       "overall_odds_launch": 4.31
@@ -1275,7 +1275,7 @@
       "name": "DEUCE$ WILD POKER",
       "price": 5.0,
       "percent_unsold": 0.5,
-      "total_unclaimed": 118005.0,
+      "total_unclaimed": 117965.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -1291,7 +1291,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 236010.0,
+      "relative_score": 235930.0,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -1315,7 +1315,7 @@
       "name": "$",
       "price": 1.0,
       "percent_unsold": 1.1,
-      "total_unclaimed": 78892.0,
+      "total_unclaimed": 78822.0,
       "top_prizes": [
         {
           "level": 2000,
@@ -1324,10 +1324,10 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 10560,
-      "ev_per_ticket": 7.470833,
-      "ev_ratio": 7.470833,
+      "ev_per_ticket": 7.464205,
+      "ev_ratio": 7.464205,
       "ev_ratio_adjusted": null,
-      "relative_score": 71720.0,
+      "relative_score": 71656.363636,
       "top_prize_odds_now": 10560.0,
       "dead_game": false,
       "flags": [
@@ -1336,26 +1336,26 @@
         "low_inventory"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
       "remaining_tickets_min": 10080,
       "remaining_tickets_max": 11040,
-      "ev_ratio_min": 7.146014,
-      "ev_ratio_max": 7.826587,
+      "ev_ratio_min": 7.139674,
+      "ev_ratio_max": 7.819643,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 3.735417
+          "ev_ratio": 3.732103
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 1.494167
+          "ev_ratio": 1.492841
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.373542
+          "ev_ratio": 0.37321
         }
       ],
       "overall_odds_launch": 4.47
@@ -1365,7 +1365,7 @@
       "name": "LUCKY DOG",
       "price": 2.0,
       "percent_unsold": 5.4,
-      "total_unclaimed": 154984.0,
+      "total_unclaimed": 154944.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -1374,10 +1374,10 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 51840,
-      "ev_per_ticket": 2.98966,
-      "ev_ratio": 1.49483,
+      "ev_per_ticket": 2.988889,
+      "ev_ratio": 1.494444,
       "ev_ratio_adjusted": null,
-      "relative_score": 28700.740741,
+      "relative_score": 28693.333333,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -1390,20 +1390,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 51360,
       "remaining_tickets_max": 52320,
-      "ev_ratio_min": 1.481116,
-      "ev_ratio_max": 1.508801,
+      "ev_ratio_min": 1.480734,
+      "ev_ratio_max": 1.508411,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.747415
+          "ev_ratio": 0.747222
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.298966
+          "ev_ratio": 0.298889
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.074742
+          "ev_ratio": 0.074722
         }
       ],
       "overall_odds_launch": 4.21
@@ -1412,8 +1412,8 @@
       "game_no": 692,
       "name": "MONEY VAULT MULTIPLIER",
       "price": 5.0,
-      "percent_unsold": 15.7,
-      "total_unclaimed": 1117745.0,
+      "percent_unsold": 15.2,
+      "total_unclaimed": 1110425.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -1433,37 +1433,37 @@
         }
       ],
       "print_run": 1320000,
-      "remaining_tickets": 207240,
-      "ev_per_ticket": 5.393481,
-      "ev_ratio": 1.078696,
+      "remaining_tickets": 200640,
+      "ev_per_ticket": 5.534415,
+      "ev_ratio": 1.106883,
       "ev_ratio_adjusted": null,
-      "relative_score": 71193.949045,
-      "top_prize_odds_now": 207240.0,
+      "relative_score": 73054.276316,
+      "top_prize_odds_now": 200640.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate"
       ],
       "confidence": "high",
-      "value_score": 73,
-      "grade": "B",
+      "value_score": 95,
+      "grade": "A",
       "rated": true,
       "reason": "Based on solid inventory data; the expected-value estimate is comparatively reliable.",
-      "remaining_tickets_min": 206580,
-      "remaining_tickets_max": 207900,
-      "ev_ratio_min": 1.075272,
-      "ev_ratio_max": 1.082143,
+      "remaining_tickets_min": 199980,
+      "remaining_tickets_max": 201300,
+      "ev_ratio_min": 1.103254,
+      "ev_ratio_max": 1.110536,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.539348
+          "ev_ratio": 0.553442
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.215739
+          "ev_ratio": 0.221377
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.053935
+          "ev_ratio": 0.055344
         }
       ],
       "overall_odds_launch": 3.79
@@ -1473,7 +1473,7 @@
       "name": "JURASSIC PARK",
       "price": 10.0,
       "percent_unsold": 10.7,
-      "total_unclaimed": 2150360.0,
+      "total_unclaimed": 2146145.0,
       "top_prizes": [
         {
           "level": 25000,
@@ -1493,15 +1493,15 @@
         },
         {
           "level": 500,
-          "remaining": 209
+          "remaining": 208
         }
       ],
       "print_run": 1200000,
       "remaining_tickets": 128400,
-      "ev_per_ticket": 16.747352,
-      "ev_ratio": 1.674735,
+      "ev_per_ticket": 16.714525,
+      "ev_ratio": 1.671452,
       "ev_ratio_adjusted": null,
-      "relative_score": 200968.224299,
+      "relative_score": 200574.299065,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -1515,20 +1515,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 127800,
       "remaining_tickets_max": 129000,
-      "ev_ratio_min": 1.666946,
-      "ev_ratio_max": 1.682598,
+      "ev_ratio_min": 1.663678,
+      "ev_ratio_max": 1.6793,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.837368
+          "ev_ratio": 0.835726
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.334947
+          "ev_ratio": 0.33429
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.083737
+          "ev_ratio": 0.083573
         }
       ],
       "overall_odds_launch": 3.36
@@ -1538,7 +1538,7 @@
       "name": "CA$H IN",
       "price": 1.0,
       "percent_unsold": 1.9,
-      "total_unclaimed": 76772.0,
+      "total_unclaimed": 76318.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -1547,10 +1547,10 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 18240,
-      "ev_per_ticket": 4.208991,
-      "ev_ratio": 4.208991,
+      "ev_per_ticket": 4.184101,
+      "ev_ratio": 4.184101,
       "ev_ratio_adjusted": null,
-      "relative_score": 40406.315789,
+      "relative_score": 40167.368421,
       "top_prize_odds_now": 18240.0,
       "dead_game": false,
       "flags": [
@@ -1559,26 +1559,26 @@
         "low_inventory"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
       "remaining_tickets_min": 17760,
       "remaining_tickets_max": 18720,
-      "ev_ratio_min": 4.101068,
-      "ev_ratio_max": 4.322748,
+      "ev_ratio_min": 4.076816,
+      "ev_ratio_max": 4.297185,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 2.104496
+          "ev_ratio": 2.092051
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.841798
+          "ev_ratio": 0.83682
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.21045
+          "ev_ratio": 0.209205
         }
       ],
       "overall_odds_launch": 4.66
@@ -1588,7 +1588,7 @@
       "name": "CASH LINE BINGO",
       "price": 3.0,
       "percent_unsold": 10.8,
-      "total_unclaimed": 398688.0,
+      "total_unclaimed": 398441.0,
       "top_prizes": [
         {
           "level": 30000,
@@ -1601,36 +1601,36 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 103680,
-      "ev_per_ticket": 3.84537,
-      "ev_ratio": 1.28179,
+      "ev_per_ticket": 3.842988,
+      "ev_ratio": 1.280996,
       "ev_ratio_adjusted": null,
-      "relative_score": 36915.555556,
+      "relative_score": 36892.685185,
       "top_prize_odds_now": 103680.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate"
       ],
       "confidence": "medium",
-      "value_score": 74,
-      "grade": "B",
+      "value_score": 93,
+      "grade": "A",
       "rated": true,
       "reason": "Inventory is thinning; the expected-value estimate carries moderate uncertainty.",
       "remaining_tickets_min": 103200,
       "remaining_tickets_max": 104160,
-      "ev_ratio_min": 1.275883,
-      "ev_ratio_max": 1.287752,
+      "ev_ratio_min": 1.275093,
+      "ev_ratio_max": 1.286954,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.640895
+          "ev_ratio": 0.640498
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.256358
+          "ev_ratio": 0.256199
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.06409
+          "ev_ratio": 0.06405
         }
       ],
       "overall_odds_launch": 3.4
@@ -1640,7 +1640,7 @@
       "name": "SKEE-BALL",
       "price": 3.0,
       "percent_unsold": 0.3,
-      "total_unclaimed": 129436.0,
+      "total_unclaimed": 129176.0,
       "top_prizes": [
         {
           "level": 30000,
@@ -1649,10 +1649,10 @@
       ],
       "print_run": 1200000,
       "remaining_tickets": 3600,
-      "ev_per_ticket": 35.954444,
-      "ev_ratio": 11.984815,
+      "ev_per_ticket": 35.882222,
+      "ev_ratio": 11.960741,
       "ev_ratio_adjusted": null,
-      "relative_score": 431453.333333,
+      "relative_score": 430586.666667,
       "top_prize_odds_now": 3600.0,
       "dead_game": false,
       "flags": [
@@ -1661,26 +1661,26 @@
         "low_inventory"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
       "remaining_tickets_min": 3000,
       "remaining_tickets_max": 4200,
-      "ev_ratio_min": 10.272698,
-      "ev_ratio_max": 14.381778,
+      "ev_ratio_min": 10.252063,
+      "ev_ratio_max": 14.352889,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 5.992408
+          "ev_ratio": 5.980371
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 2.396963
+          "ev_ratio": 2.392148
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.599241
+          "ev_ratio": 0.598037
         }
       ],
       "overall_odds_launch": 3.43
@@ -1690,7 +1690,7 @@
       "name": "PATRIOTS",
       "price": 5.0,
       "percent_unsold": 28.8,
-      "total_unclaimed": 1066385.0,
+      "total_unclaimed": 1066310.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -1710,7 +1710,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 37027.256944,
+      "relative_score": 37024.652778,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -1733,7 +1733,7 @@
       "name": "LEAP FOR LOOT",
       "price": 3.0,
       "percent_unsold": 13.0,
-      "total_unclaimed": 433182.0,
+      "total_unclaimed": 432785.0,
       "top_prizes": [
         {
           "level": 500,
@@ -1742,10 +1742,10 @@
       ],
       "print_run": 1200000,
       "remaining_tickets": 156000,
-      "ev_per_ticket": 2.776808,
-      "ev_ratio": 0.925603,
+      "ev_per_ticket": 2.774263,
+      "ev_ratio": 0.924754,
       "ev_ratio_adjusted": null,
-      "relative_score": 33321.692308,
+      "relative_score": 33291.153846,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -1758,20 +1758,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 155400,
       "remaining_tickets_max": 156600,
-      "ev_ratio_min": 0.922056,
-      "ev_ratio_max": 0.929176,
+      "ev_ratio_min": 0.921211,
+      "ev_ratio_max": 0.928325,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.462802
+          "ev_ratio": 0.462377
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.185121
+          "ev_ratio": 0.184951
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.04628
+          "ev_ratio": 0.046238
         }
       ],
       "overall_odds_launch": 3.37
@@ -1781,20 +1781,20 @@
       "name": "HOLIDAY $500S",
       "price": 5.0,
       "percent_unsold": 0.4,
-      "total_unclaimed": 150145.0,
+      "total_unclaimed": 148980.0,
       "top_prizes": [
         {
           "level": 500,
-          "remaining": 32
+          "remaining": 30
         }
       ],
       "print_run": 960000,
       "remaining_tickets": 3840,
-      "ev_per_ticket": 39.10026,
-      "ev_ratio": 7.820052,
+      "ev_per_ticket": 38.796875,
+      "ev_ratio": 7.759375,
       "ev_ratio_adjusted": null,
-      "relative_score": 375362.5,
-      "top_prize_odds_now": 120.0,
+      "relative_score": 372450.0,
+      "top_prize_odds_now": 128.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate",
@@ -1802,26 +1802,26 @@
         "low_inventory"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
       "remaining_tickets_min": 3360,
       "remaining_tickets_max": 4320,
-      "ev_ratio_min": 6.951157,
-      "ev_ratio_max": 8.937202,
+      "ev_ratio_min": 6.897222,
+      "ev_ratio_max": 8.867857,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 3.910026
+          "ev_ratio": 3.879688
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 1.56401
+          "ev_ratio": 1.551875
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.391003
+          "ev_ratio": 0.387969
         }
       ],
       "overall_odds_launch": 3.56
@@ -1831,7 +1831,7 @@
       "name": "HOLIDAY $1,000S",
       "price": 10.0,
       "percent_unsold": 19.4,
-      "total_unclaimed": 1266855.0,
+      "total_unclaimed": 1266775.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -1844,10 +1844,10 @@
       ],
       "print_run": 360000,
       "remaining_tickets": 69840,
-      "ev_per_ticket": 18.13939,
-      "ev_ratio": 1.813939,
+      "ev_per_ticket": 18.138245,
+      "ev_ratio": 1.813824,
       "ev_ratio_adjusted": null,
-      "relative_score": 65301.804124,
+      "relative_score": 65297.680412,
       "top_prize_odds_now": 159.088838,
       "dead_game": false,
       "flags": [
@@ -1855,26 +1855,26 @@
         "ev_out_of_range"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
       "remaining_tickets_min": 69660,
       "remaining_tickets_max": 70020,
-      "ev_ratio_min": 1.809276,
-      "ev_ratio_max": 1.818626,
+      "ev_ratio_min": 1.809162,
+      "ev_ratio_max": 1.818511,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.90697
+          "ev_ratio": 0.906912
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.362788
+          "ev_ratio": 0.362765
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.090697
+          "ev_ratio": 0.090691
         }
       ],
       "overall_odds_launch": 3.63
@@ -1884,7 +1884,7 @@
       "name": "SILVER 7S",
       "price": 5.0,
       "percent_unsold": 12.1,
-      "total_unclaimed": 574470.0,
+      "total_unclaimed": 574340.0,
       "top_prizes": [
         {
           "level": 10000,
@@ -1897,10 +1897,10 @@
       ],
       "print_run": 1200000,
       "remaining_tickets": 145200,
-      "ev_per_ticket": 3.956405,
-      "ev_ratio": 0.791281,
+      "ev_per_ticket": 3.95551,
+      "ev_ratio": 0.791102,
       "ev_ratio_adjusted": null,
-      "relative_score": 47476.859504,
+      "relative_score": 47466.115702,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [],
@@ -1911,20 +1911,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 144600,
       "remaining_tickets_max": 145800,
-      "ev_ratio_min": 0.788025,
-      "ev_ratio_max": 0.794564,
+      "ev_ratio_min": 0.787846,
+      "ev_ratio_max": 0.794385,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.395641
+          "ev_ratio": 0.395551
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.158256
+          "ev_ratio": 0.15822
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.039564
+          "ev_ratio": 0.039555
         }
       ],
       "overall_odds_launch": 3.79
@@ -1933,8 +1933,8 @@
       "game_no": 705,
       "name": "ALL THE MONEY",
       "price": 2.0,
-      "percent_unsold": 8.0,
-      "total_unclaimed": 309593.0,
+      "percent_unsold": 6.4,
+      "total_unclaimed": 304818.0,
       "top_prizes": [
         {
           "level": 10000,
@@ -1946,38 +1946,38 @@
         }
       ],
       "print_run": 840000,
-      "remaining_tickets": 67200,
-      "ev_per_ticket": 4.607039,
-      "ev_ratio": 2.303519,
+      "remaining_tickets": 53760,
+      "ev_per_ticket": 5.669978,
+      "ev_ratio": 2.834989,
       "ev_ratio_adjusted": null,
-      "relative_score": 38699.125,
-      "top_prize_odds_now": 33600.0,
+      "relative_score": 47627.8125,
+      "top_prize_odds_now": 26880.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate",
         "ev_out_of_range"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
-      "remaining_tickets_min": 66780,
-      "remaining_tickets_max": 67620,
-      "ev_ratio_min": 2.289212,
-      "ev_ratio_max": 2.318007,
+      "remaining_tickets_min": 53340,
+      "remaining_tickets_max": 54180,
+      "ev_ratio_min": 2.813012,
+      "ev_ratio_max": 2.857312,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 1.15176
+          "ev_ratio": 1.417495
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.460704
+          "ev_ratio": 0.566998
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.115176
+          "ev_ratio": 0.141749
         }
       ],
       "overall_odds_launch": 4.17
@@ -1987,7 +1987,7 @@
       "name": "$60,000 CASHWORD",
       "price": 5.0,
       "percent_unsold": 4.2,
-      "total_unclaimed": 406855.0,
+      "total_unclaimed": 406725.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -2000,10 +2000,10 @@
       ],
       "print_run": 1560000,
       "remaining_tickets": 65520,
-      "ev_per_ticket": 6.209631,
-      "ev_ratio": 1.241926,
+      "ev_per_ticket": 6.207647,
+      "ev_ratio": 1.241529,
       "ev_ratio_adjusted": null,
-      "relative_score": 96870.238095,
+      "relative_score": 96839.285714,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -2017,20 +2017,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 64740,
       "remaining_tickets_max": 66300,
-      "ev_ratio_min": 1.227315,
-      "ev_ratio_max": 1.256889,
+      "ev_ratio_min": 1.226923,
+      "ev_ratio_max": 1.256487,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.620963
+          "ev_ratio": 0.620765
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.248385
+          "ev_ratio": 0.248306
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.062096
+          "ev_ratio": 0.062076
         }
       ],
       "overall_odds_launch": 3.52
@@ -2039,8 +2039,8 @@
       "game_no": 708,
       "name": "ELECTRIC 8`S",
       "price": 2.0,
-      "percent_unsold": 1.0,
-      "total_unclaimed": 211335.0,
+      "percent_unsold": 0.2,
+      "total_unclaimed": 206930.0,
       "top_prizes": [
         {
           "level": 8888,
@@ -2048,12 +2048,12 @@
         }
       ],
       "print_run": 840000,
-      "remaining_tickets": 8400,
-      "ev_per_ticket": 25.158929,
-      "ev_ratio": 12.579464,
+      "remaining_tickets": 1680,
+      "ev_per_ticket": 123.172619,
+      "ev_ratio": 61.58631,
       "ev_ratio_adjusted": null,
-      "relative_score": 211335.0,
-      "top_prize_odds_now": 8400.0,
+      "relative_score": 1034650.0,
+      "top_prize_odds_now": 1680.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate",
@@ -2061,26 +2061,26 @@
         "low_inventory"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
-      "remaining_tickets_min": 7980,
-      "remaining_tickets_max": 8820,
-      "ev_ratio_min": 11.980442,
-      "ev_ratio_max": 13.241541,
+      "remaining_tickets_min": 1260,
+      "remaining_tickets_max": 2100,
+      "ev_ratio_min": 49.269048,
+      "ev_ratio_max": 82.115079,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 6.289732
+          "ev_ratio": 30.793155
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 2.515893
+          "ev_ratio": 12.317262
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.628973
+          "ev_ratio": 3.079316
         }
       ],
       "overall_odds_launch": 4.22
@@ -2089,8 +2089,8 @@
       "game_no": 709,
       "name": "CA$H BLA$T",
       "price": 5.0,
-      "percent_unsold": 5.8,
-      "total_unclaimed": 315935.0,
+      "percent_unsold": 5.9,
+      "total_unclaimed": 314885.0,
       "top_prizes": [
         {
           "level": 20000,
@@ -2106,11 +2106,11 @@
         }
       ],
       "print_run": 960000,
-      "remaining_tickets": 55680,
-      "ev_per_ticket": 5.67412,
-      "ev_ratio": 1.134824,
+      "remaining_tickets": 56640,
+      "ev_per_ticket": 5.55941,
+      "ev_ratio": 1.111882,
       "ev_ratio_adjusted": null,
-      "relative_score": 54471.551724,
+      "relative_score": 53370.338983,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [
@@ -2121,22 +2121,22 @@
       "grade": null,
       "rated": false,
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
-      "remaining_tickets_min": 55200,
-      "remaining_tickets_max": 56160,
-      "ev_ratio_min": 1.125125,
-      "ev_ratio_max": 1.144692,
+      "remaining_tickets_min": 56160,
+      "remaining_tickets_max": 57120,
+      "ev_ratio_min": 1.102539,
+      "ev_ratio_max": 1.121385,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.567412
+          "ev_ratio": 0.555941
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.226965
+          "ev_ratio": 0.222376
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.056741
+          "ev_ratio": 0.055594
         }
       ],
       "overall_odds_launch": 3.87
@@ -2146,7 +2146,7 @@
       "name": "$500 CA$H!",
       "price": 5.0,
       "percent_unsold": 0.2,
-      "total_unclaimed": 56580.0,
+      "total_unclaimed": 56565.0,
       "top_prizes": [
         {
           "level": 500,
@@ -2158,7 +2158,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 282900.0,
+      "relative_score": 282825.0,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -2182,7 +2182,7 @@
       "name": "HAMILTON",
       "price": 10.0,
       "percent_unsold": 22.5,
-      "total_unclaimed": 2002800.0,
+      "total_unclaimed": 2002395.0,
       "top_prizes": [
         {
           "level": 25000,
@@ -2207,10 +2207,10 @@
       ],
       "print_run": 1200000,
       "remaining_tickets": 270000,
-      "ev_per_ticket": 7.417778,
-      "ev_ratio": 0.741778,
+      "ev_per_ticket": 7.416278,
+      "ev_ratio": 0.741628,
       "ev_ratio_adjusted": null,
-      "relative_score": 89013.333333,
+      "relative_score": 88995.333333,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [],
@@ -2221,20 +2221,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 269400,
       "remaining_tickets_max": 270600,
-      "ev_ratio_min": 0.740133,
-      "ev_ratio_max": 0.74343,
+      "ev_ratio_min": 0.739983,
+      "ev_ratio_max": 0.74328,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.370889
+          "ev_ratio": 0.370814
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.148356
+          "ev_ratio": 0.148326
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.037089
+          "ev_ratio": 0.037081
         }
       ],
       "overall_odds_launch": 3.39
@@ -2243,8 +2243,8 @@
       "game_no": 713,
       "name": "PAY ME!",
       "price": 5.0,
-      "percent_unsold": 71.3,
-      "total_unclaimed": 3027030.0,
+      "percent_unsold": 69.6,
+      "total_unclaimed": 3004450.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -2256,7 +2256,7 @@
         },
         {
           "level": 1000,
-          "remaining": 65
+          "remaining": 63
         },
         {
           "level": 500,
@@ -2268,7 +2268,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 42454.83871,
+      "relative_score": 43167.385057,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -2290,8 +2290,8 @@
       "game_no": 716,
       "name": "COLOR BLAST CROSSWORD",
       "price": 10.0,
-      "percent_unsold": 60.3,
-      "total_unclaimed": 9118870.0,
+      "percent_unsold": 59.9,
+      "total_unclaimed": 9094980.0,
       "top_prizes": [
         {
           "level": 125000,
@@ -2307,35 +2307,35 @@
         }
       ],
       "print_run": 1800000,
-      "remaining_tickets": 1085400,
-      "ev_per_ticket": 8.401391,
-      "ev_ratio": 0.840139,
+      "remaining_tickets": 1078200,
+      "ev_per_ticket": 8.435337,
+      "ev_ratio": 0.843534,
       "ev_ratio_adjusted": null,
-      "relative_score": 151225.041459,
-      "top_prize_odds_now": 361800.0,
+      "relative_score": 151836.0601,
+      "top_prize_odds_now": 359400.0,
       "dead_game": false,
       "flags": [],
       "confidence": "high",
-      "value_score": 56,
-      "grade": "C",
+      "value_score": 65,
+      "grade": "B-",
       "rated": true,
       "reason": "Based on solid inventory data; the expected-value estimate is comparatively reliable.",
-      "remaining_tickets_min": 1084500,
-      "remaining_tickets_max": 1086300,
-      "ev_ratio_min": 0.839443,
-      "ev_ratio_max": 0.840836,
+      "remaining_tickets_min": 1077300,
+      "remaining_tickets_max": 1079100,
+      "ev_ratio_min": 0.84283,
+      "ev_ratio_max": 0.844238,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.42007
+          "ev_ratio": 0.421767
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.168028
+          "ev_ratio": 0.168707
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.042007
+          "ev_ratio": 0.042177
         }
       ],
       "overall_odds_launch": 3.15
@@ -2344,8 +2344,8 @@
       "game_no": 717,
       "name": "HI OR LO",
       "price": 5.0,
-      "percent_unsold": 20.4,
-      "total_unclaimed": 987420.0,
+      "percent_unsold": 20.0,
+      "total_unclaimed": 982220.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -2357,37 +2357,37 @@
         }
       ],
       "print_run": 960000,
-      "remaining_tickets": 195840,
-      "ev_per_ticket": 5.041973,
-      "ev_ratio": 1.008395,
+      "remaining_tickets": 192000,
+      "ev_per_ticket": 5.115729,
+      "ev_ratio": 1.023146,
       "ev_ratio_adjusted": null,
-      "relative_score": 48402.941176,
-      "top_prize_odds_now": 195840.0,
+      "relative_score": 49111.0,
+      "top_prize_odds_now": 192000.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate"
       ],
       "confidence": "high",
-      "value_score": 68,
-      "grade": "B",
+      "value_score": 85,
+      "grade": "A",
       "rated": true,
       "reason": "Based on solid inventory data; the expected-value estimate is comparatively reliable.",
-      "remaining_tickets_min": 195360,
-      "remaining_tickets_max": 196320,
-      "ev_ratio_min": 1.005929,
-      "ev_ratio_max": 1.010872,
+      "remaining_tickets_min": 191520,
+      "remaining_tickets_max": 192480,
+      "ev_ratio_min": 1.020594,
+      "ev_ratio_max": 1.02571,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.504198
+          "ev_ratio": 0.511573
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.201679
+          "ev_ratio": 0.204629
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.05042
+          "ev_ratio": 0.051157
         }
       ],
       "overall_odds_launch": 3.87
@@ -2396,8 +2396,8 @@
       "game_no": 718,
       "name": "$70 MILLION SUPREME",
       "price": 30.0,
-      "percent_unsold": 45.0,
-      "total_unclaimed": 37064600.0,
+      "percent_unsold": 44.7,
+      "total_unclaimed": 36948550.0,
       "top_prizes": [
         {
           "level": 1000000,
@@ -2421,45 +2421,45 @@
         },
         {
           "level": 1000,
-          "remaining": 879
+          "remaining": 873
         },
         {
           "level": 500,
-          "remaining": 4027
+          "remaining": 4012
         }
       ],
       "print_run": 3100000,
-      "remaining_tickets": 1395000,
-      "ev_per_ticket": 26.569606,
-      "ev_ratio": 0.885654,
+      "remaining_tickets": 1385700,
+      "ev_per_ticket": 26.664177,
+      "ev_ratio": 0.888806,
       "ev_ratio_adjusted": null,
-      "relative_score": 823657.777778,
-      "top_prize_odds_now": 697500.0,
+      "relative_score": 826589.485459,
+      "top_prize_odds_now": 692850.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate"
       ],
       "confidence": "high",
-      "value_score": 59,
-      "grade": "C",
+      "value_score": 70,
+      "grade": "B",
       "rated": true,
       "reason": "Based on solid inventory data; the expected-value estimate is comparatively reliable.",
-      "remaining_tickets_min": 1393450,
-      "remaining_tickets_max": 1396550,
-      "ev_ratio_min": 0.884671,
-      "ev_ratio_max": 0.886639,
+      "remaining_tickets_min": 1384150,
+      "remaining_tickets_max": 1387250,
+      "ev_ratio_min": 0.887813,
+      "ev_ratio_max": 0.889801,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.442827
+          "ev_ratio": 0.444403
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.177131
+          "ev_ratio": 0.177761
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.044283
+          "ev_ratio": 0.04444
         }
       ],
       "overall_odds_launch": 2.98
@@ -2468,8 +2468,8 @@
       "game_no": 719,
       "name": "EMERALD GREEN",
       "price": 5.0,
-      "percent_unsold": 36.5,
-      "total_unclaimed": 1982285.0,
+      "percent_unsold": 35.6,
+      "total_unclaimed": 1964540.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -2481,7 +2481,7 @@
         },
         {
           "level": 1000,
-          "remaining": 59
+          "remaining": 57
         }
       ],
       "print_run": null,
@@ -2489,7 +2489,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 54309.178082,
+      "relative_score": 55183.707865,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -2511,8 +2511,8 @@
       "game_no": 720,
       "name": "CROSSWORD",
       "price": 5.0,
-      "percent_unsold": 28.8,
-      "total_unclaimed": 2235230.0,
+      "percent_unsold": 28.0,
+      "total_unclaimed": 2215545.0,
       "top_prizes": [
         {
           "level": 60000,
@@ -2528,41 +2528,41 @@
         },
         {
           "level": 500,
-          "remaining": 125
+          "remaining": 123
         }
       ],
       "print_run": 1560000,
-      "remaining_tickets": 449280,
-      "ev_per_ticket": 4.975138,
-      "ev_ratio": 0.995028,
+      "remaining_tickets": 436800,
+      "ev_per_ticket": 5.072218,
+      "ev_ratio": 1.014444,
       "ev_ratio_adjusted": null,
-      "relative_score": 77612.152778,
-      "top_prize_odds_now": 149760.0,
+      "relative_score": 79126.607143,
+      "top_prize_odds_now": 145600.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate"
       ],
       "confidence": "high",
-      "value_score": 67,
-      "grade": "B-",
+      "value_score": 84,
+      "grade": "A-",
       "rated": true,
       "reason": "Based on solid inventory data; the expected-value estimate is comparatively reliable.",
-      "remaining_tickets_min": 448500,
-      "remaining_tickets_max": 450060,
-      "ev_ratio_min": 0.993303,
-      "ev_ratio_max": 0.996758,
+      "remaining_tickets_min": 436020,
+      "remaining_tickets_max": 437580,
+      "ev_ratio_min": 1.012635,
+      "ev_ratio_max": 1.016258,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.497514
+          "ev_ratio": 0.507222
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.199006
+          "ev_ratio": 0.202889
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.049751
+          "ev_ratio": 0.050722
         }
       ],
       "overall_odds_launch": 3.52
@@ -2572,7 +2572,7 @@
       "name": "RED HOT RICHES",
       "price": 5.0,
       "percent_unsold": 14.6,
-      "total_unclaimed": 570345.0,
+      "total_unclaimed": 569140.0,
       "top_prizes": [
         {
           "level": 10000,
@@ -2585,10 +2585,10 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 140160,
-      "ev_per_ticket": 4.069242,
-      "ev_ratio": 0.813848,
+      "ev_per_ticket": 4.060645,
+      "ev_ratio": 0.812129,
       "ev_ratio_adjusted": null,
-      "relative_score": 39064.726027,
+      "relative_score": 38982.191781,
       "top_prize_odds_now": null,
       "dead_game": true,
       "flags": [],
@@ -2599,20 +2599,20 @@
       "reason": "Top prize already claimed \u2014 the biggest advertised win can no longer be won.",
       "remaining_tickets_min": 139680,
       "remaining_tickets_max": 140640,
-      "ev_ratio_min": 0.811071,
-      "ev_ratio_max": 0.816645,
+      "ev_ratio_min": 0.809357,
+      "ev_ratio_max": 0.81492,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.406924
+          "ev_ratio": 0.406065
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.16277
+          "ev_ratio": 0.162426
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.040692
+          "ev_ratio": 0.040606
         }
       ],
       "overall_odds_launch": 3.87
@@ -2621,8 +2621,8 @@
       "game_no": 725,
       "name": "HIGH CARD POKER",
       "price": 5.0,
-      "percent_unsold": 7.5,
-      "total_unclaimed": 647635.0,
+      "percent_unsold": 6.8,
+      "total_unclaimed": 632840.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -2630,7 +2630,7 @@
         },
         {
           "level": 5000,
-          "remaining": 3
+          "remaining": 2
         },
         {
           "level": 1000,
@@ -2638,42 +2638,42 @@
         },
         {
           "level": 500,
-          "remaining": 30
+          "remaining": 29
         }
       ],
       "print_run": 960000,
-      "remaining_tickets": 72000,
-      "ev_per_ticket": 8.994931,
-      "ev_ratio": 1.798986,
+      "remaining_tickets": 65280,
+      "ev_per_ticket": 9.69424,
+      "ev_ratio": 1.938848,
       "ev_ratio_adjusted": null,
-      "relative_score": 86351.333333,
-      "top_prize_odds_now": 72000.0,
+      "relative_score": 93064.705882,
+      "top_prize_odds_now": 65280.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate",
         "ev_out_of_range"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
-      "remaining_tickets_min": 71520,
-      "remaining_tickets_max": 72480,
-      "ev_ratio_min": 1.787072,
-      "ev_ratio_max": 1.81106,
+      "remaining_tickets_min": 64800,
+      "remaining_tickets_max": 65760,
+      "ev_ratio_min": 1.924696,
+      "ev_ratio_max": 1.95321,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.899493
+          "ev_ratio": 0.969424
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.359797
+          "ev_ratio": 0.38777
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.089949
+          "ev_ratio": 0.096942
         }
       ],
       "overall_odds_launch": 3.91
@@ -2682,8 +2682,8 @@
       "game_no": 726,
       "name": "GONE SQUATCHIN`",
       "price": 3.0,
-      "percent_unsold": 63.5,
-      "total_unclaimed": 1923387.0,
+      "percent_unsold": 62.3,
+      "total_unclaimed": 1910911.0,
       "top_prizes": [
         {
           "level": 30000,
@@ -2699,7 +2699,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 30289.559055,
+      "relative_score": 30672.728732,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -2721,8 +2721,8 @@
       "game_no": 728,
       "name": "FORTUNE",
       "price": 20.0,
-      "percent_unsold": 61.6,
-      "total_unclaimed": 7710700.0,
+      "percent_unsold": 61.1,
+      "total_unclaimed": 7685430.0,
       "top_prizes": [
         {
           "level": 50000,
@@ -2738,11 +2738,11 @@
         },
         {
           "level": 1000,
-          "remaining": 441
+          "remaining": 436
         },
         {
           "level": 500,
-          "remaining": 1075
+          "remaining": 1072
         }
       ],
       "print_run": null,
@@ -2750,7 +2750,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 125173.701299,
+      "relative_score": 125784.451718,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -2772,8 +2772,8 @@
       "game_no": 729,
       "name": "7-11-21",
       "price": 1.0,
-      "percent_unsold": 21.9,
-      "total_unclaimed": 288969.0,
+      "percent_unsold": 18.4,
+      "total_unclaimed": 284608.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -2781,37 +2781,38 @@
         }
       ],
       "print_run": 960000,
-      "remaining_tickets": 210240,
-      "ev_per_ticket": 1.374472,
-      "ev_ratio": 1.374472,
+      "remaining_tickets": 176640,
+      "ev_per_ticket": 1.611232,
+      "ev_ratio": 1.611232,
       "ev_ratio_adjusted": null,
-      "relative_score": 13194.931507,
-      "top_prize_odds_now": 42048.0,
+      "relative_score": 15467.826087,
+      "top_prize_odds_now": 35328.0,
       "dead_game": false,
       "flags": [
-        "anomaly_candidate"
+        "anomaly_candidate",
+        "ev_out_of_range"
       ],
-      "confidence": "high",
-      "value_score": 95,
-      "grade": "A",
+      "confidence": "low",
+      "value_score": 46,
+      "grade": "D",
       "rated": true,
-      "reason": "Based on solid inventory data; the expected-value estimate is comparatively reliable.",
-      "remaining_tickets_min": 209760,
-      "remaining_tickets_max": 210720,
-      "ev_ratio_min": 1.371341,
-      "ev_ratio_max": 1.377617,
+      "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
+      "remaining_tickets_min": 176160,
+      "remaining_tickets_max": 177120,
+      "ev_ratio_min": 1.606865,
+      "ev_ratio_max": 1.615622,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.687236
+          "ev_ratio": 0.805616
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.274894
+          "ev_ratio": 0.322246
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.068724
+          "ev_ratio": 0.080562
         }
       ],
       "overall_odds_launch": 4.66
@@ -2820,8 +2821,8 @@
       "game_no": 730,
       "name": "GRAB A GRAND",
       "price": 1.0,
-      "percent_unsold": 14.8,
-      "total_unclaimed": 260148.0,
+      "percent_unsold": 11.2,
+      "total_unclaimed": 255125.0,
       "top_prizes": [
         {
           "level": 1000,
@@ -2829,38 +2830,38 @@
         }
       ],
       "print_run": 960000,
-      "remaining_tickets": 142080,
-      "ev_per_ticket": 1.830997,
-      "ev_ratio": 1.830997,
+      "remaining_tickets": 107520,
+      "ev_per_ticket": 2.372814,
+      "ev_ratio": 2.372814,
       "ev_ratio_adjusted": null,
-      "relative_score": 17577.567568,
-      "top_prize_odds_now": 28416.0,
+      "relative_score": 22779.017857,
+      "top_prize_odds_now": 21504.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate",
         "ev_out_of_range"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
-      "remaining_tickets_min": 141600,
-      "remaining_tickets_max": 142560,
-      "ev_ratio_min": 1.824832,
-      "ev_ratio_max": 1.837203,
+      "remaining_tickets_min": 107040,
+      "remaining_tickets_max": 108000,
+      "ev_ratio_min": 2.362269,
+      "ev_ratio_max": 2.383455,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.915499
+          "ev_ratio": 1.186407
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.366199
+          "ev_ratio": 0.474563
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.09155
+          "ev_ratio": 0.118641
         }
       ],
       "overall_odds_launch": 4.43
@@ -2869,8 +2870,8 @@
       "game_no": 731,
       "name": "PUMPKIN SPICE PAYOUT",
       "price": 2.0,
-      "percent_unsold": 24.0,
-      "total_unclaimed": 394037.0,
+      "percent_unsold": 23.2,
+      "total_unclaimed": 390625.0,
       "top_prizes": [
         {
           "level": 10000,
@@ -2886,7 +2887,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 16418.208333,
+      "relative_score": 16837.284483,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -2908,8 +2909,8 @@
       "game_no": 733,
       "name": "PATRIOTS",
       "price": 5.0,
-      "percent_unsold": 30.4,
-      "total_unclaimed": 1363875.0,
+      "percent_unsold": 29.5,
+      "total_unclaimed": 1352210.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -2929,7 +2930,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 44864.309211,
+      "relative_score": 45837.627119,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -2951,8 +2952,8 @@
       "game_no": 734,
       "name": "WILD BINGO",
       "price": 3.0,
-      "percent_unsold": 60.8,
-      "total_unclaimed": 1799169.0,
+      "percent_unsold": 60.2,
+      "total_unclaimed": 1794123.0,
       "top_prizes": [
         {
           "level": 30000,
@@ -2968,7 +2969,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 29591.595395,
+      "relative_score": 29802.707641,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -2990,8 +2991,8 @@
       "game_no": 735,
       "name": "LOTERIA",
       "price": 3.0,
-      "percent_unsold": 8.7,
-      "total_unclaimed": 426594.0,
+      "percent_unsold": 7.8,
+      "total_unclaimed": 419035.0,
       "top_prizes": [
         {
           "level": 30000,
@@ -3003,38 +3004,38 @@
         }
       ],
       "print_run": 840000,
-      "remaining_tickets": 73080,
-      "ev_per_ticket": 5.837356,
-      "ev_ratio": 1.945785,
+      "remaining_tickets": 65520,
+      "ev_per_ticket": 6.395528,
+      "ev_ratio": 2.131843,
       "ev_ratio_adjusted": null,
-      "relative_score": 49033.793103,
-      "top_prize_odds_now": 73080.0,
+      "relative_score": 53722.435897,
+      "top_prize_odds_now": 65520.0,
       "dead_game": false,
       "flags": [
         "anomaly_candidate",
         "ev_out_of_range"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
-      "remaining_tickets_min": 72660,
-      "remaining_tickets_max": 73500,
-      "ev_ratio_min": 1.934667,
-      "ev_ratio_max": 1.957033,
+      "remaining_tickets_min": 65100,
+      "remaining_tickets_max": 65940,
+      "ev_ratio_min": 2.118264,
+      "ev_ratio_max": 2.145597,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 0.972893
+          "ev_ratio": 1.065922
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 0.389157
+          "ev_ratio": 0.426369
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.097289
+          "ev_ratio": 0.106592
         }
       ],
       "overall_odds_launch": 3.51
@@ -3044,7 +3045,7 @@
       "name": "FIND $500!",
       "price": 5.0,
       "percent_unsold": 0.2,
-      "total_unclaimed": 75960.0,
+      "total_unclaimed": 75785.0,
       "top_prizes": [
         {
           "level": 500,
@@ -3053,10 +3054,10 @@
       ],
       "print_run": 960000,
       "remaining_tickets": 1920,
-      "ev_per_ticket": 39.5625,
-      "ev_ratio": 7.9125,
+      "ev_per_ticket": 39.471354,
+      "ev_ratio": 7.894271,
       "ev_ratio_adjusted": null,
-      "relative_score": 379800.0,
+      "relative_score": 378925.0,
       "top_prize_odds_now": 128.0,
       "dead_game": false,
       "flags": [
@@ -3065,26 +3066,26 @@
         "low_inventory"
       ],
       "confidence": "low",
-      "value_score": 44,
+      "value_score": 46,
       "grade": "D",
       "rated": true,
       "reason": "Looks better than it is: most unclaimed prize money is likely on tickets already sold but not yet claimed (claim lag).",
       "remaining_tickets_min": 1440,
       "remaining_tickets_max": 2400,
-      "ev_ratio_min": 6.33,
-      "ev_ratio_max": 10.55,
+      "ev_ratio_min": 6.315417,
+      "ev_ratio_max": 10.525694,
       "ev_scenarios": [
         {
           "assumed_claimed_share": 0.5,
-          "ev_ratio": 3.95625
+          "ev_ratio": 3.947136
         },
         {
           "assumed_claimed_share": 0.8,
-          "ev_ratio": 1.5825
+          "ev_ratio": 1.578854
         },
         {
           "assumed_claimed_share": 0.95,
-          "ev_ratio": 0.395625
+          "ev_ratio": 0.394714
         }
       ],
       "overall_odds_launch": 3.58
@@ -3094,11 +3095,11 @@
       "name": "HOLIDAY $500S",
       "price": 5.0,
       "percent_unsold": 0.0,
-      "total_unclaimed": 509430.0,
+      "total_unclaimed": 475875.0,
       "top_prizes": [
         {
           "level": 500,
-          "remaining": 181
+          "remaining": 162
         }
       ],
       "print_run": null,
@@ -3129,16 +3130,16 @@
       "game_no": 744,
       "name": "HOLIDAY $1,000S",
       "price": 10.0,
-      "percent_unsold": 3.6,
-      "total_unclaimed": 1354395.0,
+      "percent_unsold": 1.6,
+      "total_unclaimed": 1277235.0,
       "top_prizes": [
         {
           "level": 1000,
-          "remaining": 615
+          "remaining": 572
         },
         {
           "level": 500,
-          "remaining": 73
+          "remaining": 69
         }
       ],
       "print_run": null,
@@ -3146,7 +3147,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 376220.833333,
+      "relative_score": 798271.875,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -3169,8 +3170,8 @@
       "game_no": 745,
       "name": "MAINE CROSSWORD",
       "price": 3.0,
-      "percent_unsold": 86.1,
-      "total_unclaimed": 10042854.0,
+      "percent_unsold": 85.7,
+      "total_unclaimed": 10029007.0,
       "top_prizes": [
         {
           "level": 30000,
@@ -3186,7 +3187,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 116641.74216,
+      "relative_score": 117024.585764,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -3208,8 +3209,8 @@
       "game_no": 748,
       "name": "JACKPOT",
       "price": 20.0,
-      "percent_unsold": 75.1,
-      "total_unclaimed": 11694760.0,
+      "percent_unsold": 74.7,
+      "total_unclaimed": 11670680.0,
       "top_prizes": [
         {
           "level": 500000,
@@ -3229,11 +3230,11 @@
         },
         {
           "level": 1000,
-          "remaining": 873
+          "remaining": 872
         },
         {
           "level": 500,
-          "remaining": 1562
+          "remaining": 1558
         }
       ],
       "print_run": null,
@@ -3241,7 +3242,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 155722.503329,
+      "relative_score": 156234.002677,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -3263,8 +3264,8 @@
       "game_no": 749,
       "name": "GAME SHOW EXPERIENCE",
       "price": 10.0,
-      "percent_unsold": 71.5,
-      "total_unclaimed": 6184705.0,
+      "percent_unsold": 69.6,
+      "total_unclaimed": 6101295.0,
       "top_prizes": [
         {
           "level": 250000,
@@ -3272,7 +3273,7 @@
         },
         {
           "level": 25000,
-          "remaining": 6
+          "remaining": 5
         },
         {
           "level": 10000,
@@ -3280,15 +3281,15 @@
         },
         {
           "level": 5000,
-          "remaining": 10
+          "remaining": 9
         },
         {
           "level": 1000,
-          "remaining": 132
+          "remaining": 131
         },
         {
           "level": 500,
-          "remaining": 402
+          "remaining": 398
         }
       ],
       "print_run": null,
@@ -3296,7 +3297,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 86499.370629,
+      "relative_score": 87662.284483,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -3318,8 +3319,8 @@
       "game_no": 751,
       "name": "QUARTER MILLION CASH",
       "price": 20.0,
-      "percent_unsold": 74.3,
-      "total_unclaimed": 11974930.0,
+      "percent_unsold": 73.8,
+      "total_unclaimed": 11927820.0,
       "top_prizes": [
         {
           "level": 250000,
@@ -3339,15 +3340,15 @@
         },
         {
           "level": 2000,
-          "remaining": 299
+          "remaining": 297
         },
         {
           "level": 1000,
-          "remaining": 713
+          "remaining": 706
         },
         {
           "level": 500,
-          "remaining": 2420
+          "remaining": 2406
         }
       ],
       "print_run": null,
@@ -3355,7 +3356,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 161169.986541,
+      "relative_score": 161623.577236,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -3377,8 +3378,8 @@
       "game_no": 752,
       "name": "GOLD PREMIUM PLAY",
       "price": 5.0,
-      "percent_unsold": 58.5,
-      "total_unclaimed": 2928415.0,
+      "percent_unsold": 57.3,
+      "total_unclaimed": 2905365.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -3390,7 +3391,7 @@
         },
         {
           "level": 1000,
-          "remaining": 81
+          "remaining": 80
         }
       ],
       "print_run": null,
@@ -3398,7 +3399,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 50058.376068,
+      "relative_score": 50704.450262,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
@@ -3420,8 +3421,8 @@
       "game_no": 753,
       "name": "ONE-EYED JACK",
       "price": 5.0,
-      "percent_unsold": 71.5,
-      "total_unclaimed": 3058295.0,
+      "percent_unsold": 70.1,
+      "total_unclaimed": 3037065.0,
       "top_prizes": [
         {
           "level": 100000,
@@ -3433,7 +3434,7 @@
         },
         {
           "level": 1000,
-          "remaining": 94
+          "remaining": 93
         }
       ],
       "print_run": null,
@@ -3441,7 +3442,7 @@
       "ev_per_ticket": null,
       "ev_ratio": null,
       "ev_ratio_adjusted": null,
-      "relative_score": 42773.356643,
+      "relative_score": 43324.750357,
       "top_prize_odds_now": null,
       "dead_game": false,
       "flags": [
